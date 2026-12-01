@@ -1,5 +1,5 @@
 # 💫 About Me:
-Just a random dude lmao ¯\_(ツ)_/¯<br>🌱 I’m currently learning about JS framework ecosystem
+Just a random dude lmao ¯\_(ツ)_/¯<br>🌱 I’m currently learning about life and rust
 
 
 ## 🌐 Socials:
